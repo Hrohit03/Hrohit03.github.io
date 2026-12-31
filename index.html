@@ -149,6 +149,16 @@ nav b{display:flex;align-items:center}
 .fun li:hover{transform:rotate(0) scale(1.08)}
 @media (prefers-reduced-motion:no-preference){.fun li{animation:bob 4s ease-in-out infinite}.fun li:nth-child(2n){animation-delay:-2s}}
 @keyframes bob{0%,100%{translate:0 0}50%{translate:0 -5px}}
+.journey{list-style:none;margin:22px 0 18px;padding:0;position:relative}
+.journey li{position:relative;display:grid;grid-template-columns:56px 1fr;gap:14px;padding-bottom:18px}
+.journey li:not(:last-child)::after{content:"";position:absolute;left:27px;top:58px;bottom:2px;width:3px;border-radius:2px;background:linear-gradient(var(--jc),var(--line))}
+.journey i{width:56px;height:56px;border-radius:50%;background:var(--jc);display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.journey i svg{width:34px;height:34px}
+.journey .when{display:inline-block;font:700 12px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--jc);margin-top:4px}
+.journey h3{font-size:19px;line-height:1.25;margin:5px 0 2px}
+.journey p{margin:0;font-size:15px;color:var(--soft)}
+.jchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.jchips span{font:600 13px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:6px 10px;border-radius:14px;background:light-dark(#e8f0f8,#16263a);color:var(--blue)}
 </style>
 </head>
 <body>
@@ -169,7 +179,11 @@ nav b{display:flex;align-items:center}
     </div>
     <ul class="tags"><li>EEG</li><li>EMG</li><li>Motion capture</li><li>Motor preparation</li><li>Motor inhibition</li><li>Muscle synergies</li><li>Exosuits</li></ul>
     <p class="lead">I study how the brain prepares and controls voluntary movement, and how muscles work together to carry it out, using EEG, EMG, motion capture and metabolic measures.</p>
-    <p>After my PhD in Psychology and Social Neuroscience at Sapienza University of Rome, I joined the Department of Physiology at AIIMS New Delhi on a DRDO-funded project, run with IIT Delhi, to develop an upper-limb exosuit. There I worked with biomechanics and electrical engineers from IIT Delhi, studying pre-movement brain activity, muscle synergies and joint angles during movement. Now, in the Jana Lab of Cognitive Neuroscience in the Department of Humanities and Social Sciences at IIT Delhi, I study how people decide to stop a movement.</p>
+    <ol class="journey" aria-label="My path so far">
+      <li style="--jc:#7b4fa6"><i><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 19 24 10l20 9-20 9z" fill="#fff"/><path d="M12 23v9c4 4 20 4 24 0v-9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 19v11" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i><div><b class="when">2020 to 2023 · Rome, Italy</b><h3>PhD, Psychology and Social Neuroscience</h3><p>Sapienza University of Rome</p></div></li>
+      <li style="--jc:#0b4f8a"><i><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 38V24c0-4 3-7 7-7h6l8-9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="24" r="3.5" fill="#fff"/><path d="M14 30h10M14 35h10" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 8l5 2-2 5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 22c3 2 4 6 2 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i><div><b class="when">2024 to 2026 · AIIMS New Delhi</b><h3>Building an upper-limb exosuit</h3><p>Department of Physiology, on a DRDO-funded project with biomechanics and electrical engineers from IIT Delhi</p><div class="jchips"><span>Pre-movement brain activity</span><span>Muscle synergies</span><span>Joint angles</span></div></div></li>
+      <li style="--jc:#c1121f"><i><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M20 10c-5 0-8 4-8 8-4 1-5 6-2 9-2 4 1 9 6 9 1 3 4 4 6 3V11c-1-1-1-1-2-1z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 39c2 1 5 0 6-3 2 0 3-1 4-2" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="22" r="8" fill="#fff"/><path d="M31 22h8" stroke="#c1121f" stroke-width="3" stroke-linecap="round"/></svg></i><div><b class="when">2026 to now · IIT Delhi</b><h3>How we decide to stop a movement</h3><p>Jana Lab of Cognitive Neuroscience, Department of Humanities and Social Sciences</p></div></li>
+    </ol>
     <p class="aside">Outside of academics, there's the beach, the open road and a lot of cricket. <a href="#life">More about me</a>.</p>
     <div class="btns">
       <a class="btn fill" href="#publications">Publications</a>
