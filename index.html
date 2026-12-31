@@ -17,6 +17,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,"Times New Roman",serif;overflow-x:clip}
 a{color:var(--blue)}a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
@@ -25,10 +26,10 @@ nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid
 nav .wrap{display:flex;gap:4px 20px;align-items:center;flex-wrap:wrap;padding:10px 0}
 nav b{font-weight:600;margin-right:auto}
 nav .links{display:flex;gap:2px 16px;overflow-x:auto}
-nav .links a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0;white-space:nowrap}
+nav .links a{flex:none;color:var(--ink);text-decoration:none;font:500 15px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:10px 0;white-space:nowrap}
 nav .links a:hover{color:var(--blue)}
 @media(min-width:901px){nav{position:sticky}}
-@media(max-width:900px){nav{position:static}}
+@media(max-width:900px){nav{position:static}nav .links{flex-wrap:wrap;gap:8px;overflow:visible;padding-bottom:12px}nav .links a{padding:7px 12px;border:1px solid var(--line);border-radius:18px;background:var(--panel);font-size:14px}}
 h1,h2,h3{font-weight:600;line-height:1.05;margin:0}
 h1{font-size:clamp(36px,6vw,52px)}
 h2{font-size:clamp(28px,4vw,40px);margin-bottom:24px}
@@ -140,6 +141,14 @@ nav b{display:flex;align-items:center}
 .res figcaption{font-size:15px;color:var(--soft);margin-top:10px}
 .res svg.synill{display:block;width:100%;height:auto;border-radius:6px}
 .res .cite{font-size:14px;color:var(--soft);margin-top:6px}
+.fun{position:relative;margin-top:18px;padding:26px 22px 30px;border-radius:22px;background:radial-gradient(circle at 12% 18%,rgba(255,209,102,.35),transparent 40%),radial-gradient(circle at 88% 22%,rgba(239,71,111,.35),transparent 42%),radial-gradient(circle at 50% 100%,rgba(6,214,160,.3),transparent 45%),rgba(255,255,255,.06);border:2px dashed rgba(255,255,255,.35);overflow:hidden}
+.fun-lead{font-size:17px;max-width:62ch;margin:0 auto 20px;text-align:center;color:#fff}
+.fun ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:16px 14px}
+.fun li{display:flex;align-items:center;gap:8px;padding:8px 16px 8px 8px;border-radius:40px;background:var(--c);color:#10223a;font:700 calc(15px * var(--s))/1.1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;transform:rotate(var(--r));box-shadow:0 6px 0 rgba(0,0,0,.25);transition:transform .25s}
+.fun li svg{width:calc(40px * var(--s));height:calc(40px * var(--s));background:#0d2a47;border-radius:50%;padding:5px;flex:none}
+.fun li:hover{transform:rotate(0) scale(1.08)}
+@media (prefers-reduced-motion:no-preference){.fun li{animation:bob 4s ease-in-out infinite}.fun li:nth-child(2n){animation-delay:-2s}}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -5px}}
 </style>
 </head>
 <body>
@@ -147,7 +156,7 @@ nav b{display:flex;align-items:center}
 <nav aria-label="Sections"><div class="wrap band" style="padding-block:0">
   <b><span class="mark" aria-hidden="true">RY</span>Rohit Kumar Yadav</b>
   <div class="links scroll">
-    <a href="#about">About</a><a href="#research">Research</a><a href="#recordings">Recordings</a><a href="#results">Results</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#research">Research</a><a href="#recordings">Recordings</a><a href="#results">Results</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#life">Life</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
   </div>
 </div></nav>
 
@@ -161,7 +170,7 @@ nav b{display:flex;align-items:center}
     <ul class="tags"><li>EEG</li><li>EMG</li><li>Motion capture</li><li>Motor preparation</li><li>Motor inhibition</li><li>Muscle synergies</li><li>Exosuits</li></ul>
     <p class="lead">I study how the brain prepares and controls voluntary movement, and how muscles work together to carry it out, using EEG, EMG, motion capture and metabolic measures.</p>
     <p>After my PhD in Psychology and Social Neuroscience at Sapienza University of Rome, I joined the Department of Physiology at AIIMS New Delhi on a DRDO-funded project, run with IIT Delhi, to develop an upper-limb exosuit. There I worked with biomechanics and electrical engineers from IIT Delhi, studying pre-movement brain activity, muscle synergies and joint angles during movement. Now, in the Jana Lab of Cognitive Neuroscience in the Department of Humanities and Social Sciences at IIT Delhi, I study how people decide to stop a movement.</p>
-    <p class="aside">Outside of academics: a beach person who loves travelling and long drives, watching Netflix, being far too into cricket and football, running, and going down rabbit holes by following hyperlinks in nerdy articles.</p>
+    <p class="aside">Outside of academics, there's the beach, the open road and a lot of cricket. <a href="#life">More about me</a>.</p>
     <div class="btns">
       <a class="btn fill" href="#publications">Publications</a>
       <a class="btn" href="#contact">Get in touch</a>
@@ -383,8 +392,13 @@ nav b{display:flex;align-items:center}
 
 <section class="band" id="results" style="border-top:1px solid var(--line)"><div class="wrap">
   <h2>Results from my research</h2>
-  <p class="note" style="margin-top:0">What the brain does before a lift, and how muscles share the work during it.</p>
+  <p class="note" style="margin-top:0">What the brain does before and during a lift, and how muscles share the work.</p>
   <div class="res">
+    <figure class="regions">
+      <h3>The brain regions I study</h3>
+      <img src="fig-regions.jpg" width="554" height="700" loading="lazy" alt="Top view of the brain with labelled regions in both hemispheres: lateral prefrontal cortex, premotor cortex, supplementary motor area, primary motor cortex and posterior parietal cortex" style="max-width:360px;margin-inline:auto">
+      <figcaption>Regions in both hemispheres that plan and control movement: lateral prefrontal cortex (LPFC), premotor cortex (PrMC), supplementary motor area (SMA), primary motor cortex (PMC) and posterior parietal cortex (PPC).</figcaption>
+    </figure>
     <figure>
       <h3>Brain states in the half second before a lift</h3>
       <img src="fig-microstates.jpg" width="1400" height="719" loading="lazy" alt="Eight scalp maps of pre-movement EEG microstates, with maps 2 and 6 highlighted, and box plots showing that these maps change between 2.5 kg and 8 kg lifts">
@@ -399,6 +413,12 @@ nav b{display:flex;align-items:center}
       </div>
       <figcaption>Source analysis (sLORETA) placed map 2 in the right insula and map 6 in the right cingulate gyrus.</figcaption>
       <div class="cite">From Yadav, Ghosh et al. (2026), <a href="https://doi.org/10.3389/fncom.2026.1784913">Frontiers in Computational Neuroscience</a>, open access.</div>
+    </figure>
+    <figure>
+      <h3>Brain rhythms as the load gets heavier</h3>
+      <img src="fig-tf.jpg" width="1098" height="1322" loading="lazy" alt="Time-frequency maps at electrodes C3 and Cz comparing each load with the next lighter one, with significant clusters outlined">
+      <figcaption>Time-frequency contrasts at C3, over the left motor cortex, and Cz, over the midline motor areas, for each step up in load (0 to 8 kg). Red means more power with the heavier load and blue means less, with significant clusters outlined. The dashed line marks the cue to move.</figcaption>
+      <div class="cite">Supplementary Figure S2 from our graded-load study (Bhagat, Yadav, Ghosh et al.).</div>
     </figure>
     <figure>
       <h3>How muscles share the work in a loading and unloading task</h3>
@@ -439,6 +459,23 @@ nav b{display:flex;align-items:center}
   <h2>Methods and tools</h2>
   <div id="sk"></div>
   <p class="note">Languages: Hindi, English and Italian.</p>
+</div></section>
+
+<section class="band field" id="life"><div class="wrap">
+  <h2>Outside of academics</h2>
+  <div class="fun">
+    <p class="fun-lead">A beach person who loves travelling and long drives, watching Netflix, being far too into cricket and football, running, and going down rabbit holes by following hyperlinks in nerdy articles.</p>
+    <ul>
+      <li style="--c:#ffd166;--r:-6deg;--s:1.15"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="35" cy="12" r="5" fill="#ffc94d"/><path d="M6 38c4-3 8-3 12 0s8 3 12 0 8-3 12 0" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 36 22 14" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 18c4-7 18-9 26-2-8-2-14 0-14 0s-6-4-12 2z" fill="#ff6b74" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span>Beach person</span></li>
+      <li style="--c:#06d6a0;--r:4deg;--s:1"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 24h34M24 7c6 6 6 28 0 34M24 7c-6 6-6 28 0 34" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 10l8 4-3 2-6-2z" fill="#ff6b74"/></svg><span>Travelling</span></li>
+      <li style="--c:#ef476f;--r:-3deg;--s:1.05"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 30l3-9c1-3 3-4 6-4h14c3 0 5 1 6 4l3 9v7H8z" fill="#ff6b74" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M14 22h20" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="15" cy="37" r="4" fill="#0b4f8a" stroke="#fff" stroke-width="2"/><circle cx="33" cy="37" r="4" fill="#0b4f8a" stroke="#fff" stroke-width="2"/></svg><span>Long drives</span></li>
+      <li style="--c:#118ab2;--r:7deg;--s:0.95"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="9" width="36" height="24" rx="3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 40h12M24 33v7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 15v12l9-6z" fill="#ff6b74"/></svg><span>Netflix</span></li>
+      <li style="--c:#f78c6b;--r:-5deg;--s:1.2"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 38 30 14l5 4-18 24z" fill="#e8c48a" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M33 16l5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="34" r="5" fill="#ff6b74" stroke="#fff" stroke-width="2"/><path d="M31.5 31.5c2 1 4 3 7 6" stroke="#fff" stroke-width="1.2" fill="none"/></svg><span>Cricket</span></li>
+      <li style="--c:#8ac926;--r:3deg;--s:1"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16" fill="#fff"/><path d="M24 15l7 5-3 8h-8l-3-8z" fill="#0d2a47"/><path d="M24 8v7M31 20l8-3M28 28l5 7M20 28l-5 7M17 20l-8-3" stroke="#0d2a47" stroke-width="2"/></svg><span>Football</span></li>
+      <li style="--c:#ff99c8;--r:-7deg;--s:1.1"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="29" cy="9" r="4" fill="#ff6b74"/><path d="M27 16l-6 9 7 5-3 10M21 25l-7 3M27 16l7 6 6-1M28 30l-11 4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Running</span></li>
+      <li style="--c:#b388eb;--r:5deg;--s:0.95"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 40l12-12M22 28a6 6 0 0 1 0-8l6-6a6 6 0 0 1 8 8l-3 3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 20a6 6 0 0 1 0 8l-6 6a6 6 0 0 1-8-8l3-3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38" cy="38" r="6" fill="#ff6b74"/><path d="M41 41l4 4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Rabbit holes</span></li>
+    </ul>
+  </div>
 </div></section>
 
 <section class="band" id="gallery" style="background:var(--panel)"><div class="wrap">
