@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr. Rohit Kumar Yadav | Postdoctoral Fellow, IIT Delhi</title>
-<meta name="description" content="Dr. Rohit Kumar Yadav (Hrohit Yadav), Postdoctoral Fellow at IIT Delhi. Research on pre-movement brain activity, motor inhibition, muscle synergies and assistive exosuits using EEG, EMG, motion capture and metabolic measures.">
+<meta name="description" content="Dr. Rohit Kumar Yadav (Hrohit Yadav), Postdoctoral Fellow in Cognitive Neuroscience, Department of Humanities and Social Sciences, IIT Delhi. Research on pre-movement brain activity, motor inhibition, muscle synergies and assistive exosuits using EEG, EMG, motion capture and metabolic measures.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
@@ -132,6 +132,13 @@ nav b{display:flex;align-items:center}
 .gal figure{break-inside:avoid;margin:0 0 16px;background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .gal img{display:block;width:100%;height:auto}
 .gal figcaption{font-size:14px;color:var(--soft);padding:8px 12px 10px}
+.res{display:grid;gap:22px}
+.res figure{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px}
+.res .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.res img{display:block;width:100%;height:auto;border-radius:6px;background:#fff}
+.res h3{font-size:18px;margin:0 0 4px}
+.res figcaption{font-size:15px;color:var(--soft);margin-top:10px}
+.res .cite{font-size:14px;color:var(--soft);margin-top:6px}
 </style>
 </head>
 <body>
@@ -139,7 +146,7 @@ nav b{display:flex;align-items:center}
 <nav aria-label="Sections"><div class="wrap band" style="padding-block:0">
   <b><span class="mark" aria-hidden="true">RY</span>Rohit Kumar Yadav</b>
   <div class="links scroll">
-    <a href="#about">About</a><a href="#research">Research</a><a href="#recordings">Recordings</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#research">Research</a><a href="#recordings">Recordings</a><a href="#results">Results</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
   </div>
 </div></nav>
 
@@ -148,11 +155,11 @@ nav b{display:flex;align-items:center}
     <div class="id">
       <img class="pic" src="photo.jpg" width="640" height="798" alt="Portrait of Rohit Kumar Yadav">
       <div><h1>Dr. Rohit Kumar Yadav</h1>
-      <div class="role">Postdoctoral Fellow, Indian Institute of Technology Delhi (IIT Delhi)</div></div>
+      <div class="role">Postdoctoral Fellow, Cognitive Neuroscience, Department of Humanities and Social Sciences (HSS), Indian Institute of Technology Delhi (IIT Delhi)</div></div>
     </div>
     <ul class="tags"><li>EEG</li><li>EMG</li><li>Motion capture</li><li>Motor preparation</li><li>Motor inhibition</li><li>Muscle synergies</li><li>Exosuits</li></ul>
     <p class="lead">I study how the brain prepares and controls voluntary movement, and how muscles work together to carry it out, using EEG, EMG, motion capture and metabolic measures.</p>
-    <p>After my PhD in Psychology and Social Neuroscience at Sapienza University of Rome, I joined AIIMS New Delhi, where I worked with engineers at IIT Delhi on pre-movement brain activity, muscle synergies and an upper-limb assistive exosuit. At IIT Delhi I am now developing work on how people decide to stop a movement.</p>
+    <p>After my PhD in Psychology and Social Neuroscience at Sapienza University of Rome, I joined the Department of Physiology at AIIMS New Delhi on a DRDO-funded project, run with IIT Delhi, to develop an upper-limb exosuit. There I worked with biomechanics and electrical engineers from IIT Delhi, studying pre-movement brain activity, muscle synergies and joint angles during movement. Now, in the Jana Lab of Cognitive Neuroscience in the Department of Humanities and Social Sciences at IIT Delhi, I study how people decide to stop a movement.</p>
     <p class="aside">Outside of academics: a beach person who loves travelling and long drives, watching Netflix, being far too into cricket and football, running, and going down rabbit holes by following hyperlinks in nerdy articles.</p>
     <div class="btns">
       <a class="btn fill" href="#publications">Publications</a>
@@ -373,6 +380,35 @@ nav b{display:flex;align-items:center}
   </div>
 </div></section>
 
+<section class="band" id="results" style="border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Results from my research</h2>
+  <p class="note" style="margin-top:0">What the brain does before a lift, and how muscles share the work during it.</p>
+  <div class="res">
+    <figure>
+      <h3>Brain states in the half second before a lift</h3>
+      <img src="fig-microstates.jpg" width="1400" height="719" loading="lazy" alt="Eight scalp maps of pre-movement EEG microstates, with maps 2 and 6 highlighted, and box plots showing that these maps change between 2.5 kg and 8 kg lifts">
+      <figcaption>Eight scalp maps of EEG microstates found in the 500 ms before a biceps curl. Maps 2 and 6 changed with the load: each explained less of the signal at 8 kg than at a lighter load.</figcaption>
+      <div class="cite">From Yadav, Ghosh et al. (2026), <a href="https://doi.org/10.3389/fncom.2026.1784913">Frontiers in Computational Neuroscience</a>, open access.</div>
+    </figure>
+    <figure>
+      <h3>Where those brain states come from</h3>
+      <div class="pair">
+        <img src="fig-source-A.jpg" width="924" height="568" loading="lazy" alt="sLORETA source map for microstate map 2, with the peak in the right insula shown on a cortical surface and MRI slices">
+        <img src="fig-source-B.jpg" width="733" height="596" loading="lazy" alt="sLORETA source map for microstate map 6, with the peak in the right cingulate gyrus shown on a cortical surface and MRI slices">
+      </div>
+      <figcaption>Source analysis (sLORETA) placed map 2 in the right insula and map 6 in the right cingulate gyrus.</figcaption>
+      <div class="cite">From Yadav, Ghosh et al. (2026), <a href="https://doi.org/10.3389/fncom.2026.1784913">Frontiers in Computational Neuroscience</a>, open access.</div>
+    </figure>
+    <figure>
+      <h3>Five muscle synergies in a loading and unloading task</h3>
+      <img src="fig-syn-weights.jpg" width="1300" height="661" loading="lazy" alt="Bar charts of muscle weights for five synergies across 16 muscles on both sides of the body">
+      <img src="fig-syn-act.jpg" width="946" height="515" loading="lazy" alt="Activation curves of the five synergies across a lift, from pickup to drop" style="margin-top:12px;max-width:760px">
+      <figcaption>Surface EMG from 16 muscles on both sides of the body, split into synergies with non-negative matrix factorization. Five synergies explained about 92% of muscle activity in the group average: one for the trunk and thighs, one for the calves, one for the rear shoulders, one for the elbow and one for the biceps and front shoulders. The lower panel shows when each synergy is active between picking up and dropping the load.</figcaption>
+      <div class="cite">From my manuscript in preparation on muscle synergies in a loading and unloading task.</div>
+    </figure>
+  </div>
+</div></section>
+
 <section class="band" id="publications" style="background:var(--panel)"><div class="wrap">
   <h2>Selected publications</h2>
   <div class="cards" id="pubs"></div>
@@ -473,7 +509,7 @@ const ic={
  ms:'<svg viewBox="0 0 80 64"><path d="M14 32c8-14 20-14 26 0s18 14 26 0" fill="none" stroke="#fff" stroke-width="3"/><g fill="#ff8a92"><circle cx="24" cy="24" r="3"/><circle cx="40" cy="32" r="3"/><circle cx="56" cy="40" r="3"/></g></svg>'
 };
 const proj=[
- ["stop","Deciding to stop a movement","2026 – present","Ongoing","IIT Delhi",["EEG","Motor inhibition","Awareness"],"When a person decides to stop a movement, and when they become aware of that decision, measured with EEG alongside behaviour."],
+ ["stop","Deciding to stop a movement","2026 – present","Ongoing","Jana Lab, HSS, IIT Delhi",["EEG","Motor inhibition","Awareness"],"When a person decides to stop a movement, and when they become aware of that decision, measured with EEG alongside behaviour."],
  ["brain","Pre-movement brain dynamics","2024 – 2026","Writing up","AIIMS New Delhi · IIT Delhi",["EEG microstates","Time-frequency","Source analysis"],"What the brain does in the moments before a voluntary lift, and whether those signals carry the load a person intends to move."],
  ["muscle","Muscle synergies in loading and unloading","2024 – 2026","Writing up","AIIMS New Delhi · IIT Delhi",["EMG","Motion capture","Synergies"],"How groups of upper- and lower-limb muscles coordinate across the phases of a repeated loading and unloading task."],
  ["exo","Wearable soft robotics exosuit","2024 – 2026","Completed","AIIMS New Delhi · IIT Delhi · DRDO-funded",["Exosuit","OpenSim","Metabolic cost"],"Testing a cable-driven, bilateral upper-limb exosuit for gravity compensation, with muscle activity, joint kinematics and oxygen uptake."],
@@ -502,7 +538,7 @@ const P=(pts)=>pts.map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).j
  document.getElementById('sEMG').innerHTML=`<text x="4" y="56" font-size="12" fill="var(--soft)">EMG</text><path d="${P(e)}" fill="none" stroke="var(--red)" stroke-width="1.1"/><text x="4" y="124" font-size="12" fill="var(--soft)">elbow</text><text x="4" y="138" font-size="12" fill="var(--soft)">angle</text><path d="${P(a)}" fill="none" stroke="var(--blue)" stroke-width="2.4"/><line x1="36" y1="150" x2="312" y2="150" stroke="var(--line)"/>`;}
 
 const exp=[
- ["Dec 2026 – present","Postdoctoral Fellow","Indian Institute of Technology Delhi"],
+ ["Dec 2026 – present","Institute Postdoctoral Fellow","Jana Lab of Cognitive Neuroscience, Department of Humanities and Social Sciences (HSS), IIT Delhi, with Prof. Sumitash Jana."],
  ["Feb 2024 – Dec 2026","Research Associate-III","Department of Physiology, AIIMS New Delhi, with IIT Delhi. DRDO-funded project on wearable soft robotics for upper-limb muscle power augmentation with a brain-machine interface."],
  ["Nov 2023 – Feb 2024","Scientist-C","Department of Neurology, AIIMS New Delhi. Cognitive decline in multiple sclerosis."],
  ["Jun 2018 – Jan 2020","Senior Research Fellow","NIMHANS, Bengaluru. Cognitive retraining and EEG neurofeedback in traumatic brain injury."]
