@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr. Rohit Kumar Yadav | Postdoctoral Fellow, IIT Delhi</title>
 <meta name="description" content="Dr. Rohit Kumar Yadav (Hrohit Yadav), Postdoctoral Fellow at IIT Delhi. Research on pre-movement brain activity, motor inhibition, muscle synergies and assistive exosuits using EEG, EMG, motion capture and metabolic measures.">
-<meta name="claude:search" content="A personal academic website for a movement neuroscientist, with a short bio, research themes, publications, experience, education and contact details. It opens with a portrait and a labelled illustration of a motion capture lab with cameras, a treadmill and a participant wearing markers and a metabolic mask, and its research section holds a poster-style figure with a recording set-up, a brain map of motor areas, a trial timeline and a flow from intention to action or stopping. Also known as a researcher homepage, faculty profile or academic portfolio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
@@ -95,14 +94,52 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
 .contact dd{margin:0;color:var(--ink);overflow-wrap:anywhere}
 .contact a{text-decoration:none}
 @media(max-width:420px){.contact{grid-template-columns:minmax(0,1fr);gap:0}.contact dd{margin-bottom:10px}}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--blue);color:#fff;font:600 15px/1 Literata,Georgia,serif;margin-right:10px;flex:none}
+nav b{display:flex;align-items:center}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 18px;padding:0}
+.tags li{font-size:14px;padding:5px 12px;border-radius:20px;background:light-dark(#e8f0f8,#16263a);color:var(--blue);border:1px solid light-dark(#c9dbee,#24405f)}
+.intro{font-size:17px;color:#dbe6f2;max-width:70ch;margin-bottom:8px}
+.sig{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.sig figure{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 14px 10px}
+.sig h3{font-size:17px;margin-bottom:2px}
+.sig .k{font-size:14px;color:var(--soft);margin-bottom:8px}
+.sig svg{width:100%;height:auto;display:block}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:14px;margin-top:22px}
+.stat{border-top:3px solid var(--red);padding-top:10px}
+.stat b{display:block;font-size:clamp(34px,5vw,46px);line-height:1;color:var(--ink)}
+.stat span{font-size:15px;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pill{font-size:13px;padding:3px 10px;border-radius:14px;background:var(--panel);border:1px solid var(--line);color:var(--soft)}
+.pill.oa{color:light-dark(#1f6f3f,#7fd6a0);border-color:light-dark(#b9dfc7,#2b5a3e)}
+.pill.role{color:var(--red);border-color:light-dark(#f0c3c7,#5a2a2e)}
+.card h3{font-size:18px;line-height:1.3;margin:2px 0 0}
+.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{color:var(--blue);text-decoration:underline}
+.card .a{font-size:15px;color:var(--soft)}
+.card .a .me{color:var(--ink);font-weight:600}
+.card .v{font-size:15px;font-style:italic;color:var(--soft)}
+.card .go{margin-top:auto;font-size:15px}
+.proj .thumb{height:96px;border-radius:8px;display:grid;place-items:center;background:var(--blueField)}
+.proj .thumb svg{height:76px;width:auto}
+.proj p{font-size:16px;margin:0}
+.pubhead{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:baseline;margin:30px 0 12px}
+.pubhead h3{font-size:22px;margin:0}
+.links2{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.links2 a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;color:var(--ink);text-decoration:none;font-size:15px;background:var(--bg)}
+.links2 a:hover{border-color:var(--blue);color:var(--blue)}
+.gal{columns:3 260px;column-gap:16px}
+.gal figure{break-inside:avoid;margin:0 0 16px;background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.gal img{display:block;width:100%;height:auto}
+.gal figcaption{font-size:14px;color:var(--soft);padding:8px 12px 10px}
 </style>
 </head>
 <body>
 
 <nav aria-label="Sections"><div class="wrap band" style="padding-block:0">
-  <b>Rohit Kumar Yadav</b>
+  <b><span class="mark" aria-hidden="true">RY</span>Rohit Kumar Yadav</b>
   <div class="links scroll">
-    <a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#skills">Methods</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#research">Research</a><a href="#recordings">Recordings</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
   </div>
 </div></nav>
 
@@ -113,6 +150,7 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
       <div><h1>Dr. Rohit Kumar Yadav</h1>
       <div class="role">Postdoctoral Fellow, Indian Institute of Technology Delhi (IIT Delhi)</div></div>
     </div>
+    <ul class="tags"><li>EEG</li><li>EMG</li><li>Motion capture</li><li>Motor preparation</li><li>Motor inhibition</li><li>Muscle synergies</li><li>Exosuits</li></ul>
     <p class="lead">I study how the brain prepares and controls voluntary movement, and how muscles work together to carry it out, using EEG, EMG, motion capture and metabolic measures.</p>
     <p>After my PhD in Psychology and Social Neuroscience at Sapienza University of Rome, I joined AIIMS New Delhi, where I worked with engineers at IIT Delhi on pre-movement brain activity, muscle synergies and an upper-limb assistive exosuit. At IIT Delhi I am now developing work on how people decide to stop a movement.</p>
     <p class="aside">Outside of academics: a beach person who loves travelling and long drives, watching Netflix, being far too into cricket and football, running, and going down rabbit holes by following hyperlinks in nerdy articles.</p>
@@ -198,7 +236,7 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
 
 <section class="band field" id="research"><div class="wrap">
   <h2>Research</h2>
-  <div class="themes" id="themes"></div>
+  <p class="intro">My work follows a movement from the first intention to the last muscle twitch: what the brain prepares before we move, how muscles share the work, how wearable robots can help, and how we decide to stop.</p>
   <figure class="fig2">
     <svg class="plate" viewBox="0 0 560 650" role="img" aria-labelledby="figT">
       <title id="figT">Research overview: a participant recorded with an EEG cap, EMG sensors, motion capture markers and a Vicon camera; a brain map with the precentral gyrus, premotor cortex and DLPFC; a trial timeline with a pre-movement window, a go trial and a stop trial; and a flow from intention to action or stopping</title>
@@ -314,18 +352,38 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
     </svg>
     <figcaption>From intention to action, or to stopping: brain, muscle and movement measured together.</figcaption>
   </figure>
-  <p class="earlier"><b>Earlier work.</b> EEG study of how emotional state and a partner's presence shape experimentally induced pain (PhD, Sapienza University of Rome); EEG neurofeedback and cognitive retraining after traumatic brain injury (NIMHANS); cognitive decline in multiple sclerosis (AIIMS New Delhi).</p>
 </div></section>
 
-<section class="band" id="publications"><div class="wrap">
-  <h2>Publications</h2>
-  <h3 class="sub">Journal articles</h3>
-  <ul class="pubs" id="pubs"></ul>
-  <h3 class="sub">Preprint</h3>
-  <ul class="pubs" id="pre"></ul>
-  <h3 class="sub">In preparation</h3>
-  <ul class="pubs" id="prep"></ul>
-  <p class="note" style="margin-top:12px">+ equal contribution</p>
+<section class="band" id="recordings"><div class="wrap">
+  <h2>The recordings behind the work</h2>
+  <div class="sig">
+    <figure><h3>EEG</h3><div class="k">Motor-area channels around a self-paced lift</div>
+      <svg id="sEEG" viewBox="0 0 320 170" role="img" aria-label="Example EEG traces from channels C3, Cz and C4, with movement onset marked"></svg></figure>
+    <figure><h3>Power spectrum</h3><div class="k">Alpha and beta power drop before movement</div>
+      <svg id="sPSD" viewBox="0 0 320 170" role="img" aria-label="Example EEG power spectrum at rest and before movement, with alpha and beta bands shaded"></svg></figure>
+    <figure><h3>EMG and motion</h3><div class="k">Biceps activity and elbow angle during a lift</div>
+      <svg id="sEMG" viewBox="0 0 320 170" role="img" aria-label="Example biceps EMG burst and elbow angle curve during a lift"></svg></figure>
+  </div>
+  <p class="note" style="margin-top:10px">Illustrative example signals, drawn for this page.</p>
+  <div class="stats">
+    <div class="stat"><b>5</b><span>journal articles</span></div>
+    <div class="stat"><b>1</b><span>preprint under review</span></div>
+    <div class="stat"><b>2</b><span>manuscripts in preparation</span></div>
+    <div class="stat"><b>7</b><span>research projects</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="publications" style="background:var(--panel)"><div class="wrap">
+  <h2>Selected publications</h2>
+  <div class="cards" id="pubs"></div>
+  <div class="pubhead"><h3>Preprint and manuscripts in preparation</h3></div>
+  <div class="cards" id="more"></div>
+  <p class="note" style="margin-top:14px">+ equal contribution</p>
+</div></section>
+
+<section class="band" id="projects"><div class="wrap">
+  <h2>Research projects</h2>
+  <div class="cards" id="proj"></div>
 </div></section>
 
 <section class="band" id="experience" style="background:var(--panel)"><div class="wrap two">
@@ -347,6 +405,27 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
   <p class="note">Languages: Hindi, English and Italian.</p>
 </div></section>
 
+<section class="band" id="gallery" style="background:var(--panel)"><div class="wrap">
+  <h2>Gallery</h2>
+  <p class="note" style="margin-top:0">Conferences, talks and the people I work with.</p>
+  <div class="gal">
+    <figure><img src="gallery/g05.jpg" width="718" height="1200" loading="lazy" alt="With my poster on pre-movement EEG microstates and load in the biceps curl, NBRCOM 2024, AIIMS New Delhi"><figcaption>With my poster on pre-movement EEG microstates and load in the biceps curl, NBRCOM 2024, AIIMS New Delhi</figcaption></figure>
+    <figure><img src="gallery/g14.jpg" width="675" height="1200" loading="lazy" alt="At my desk, with a brain map on screen"><figcaption>At my desk, with a brain map on screen</figcaption></figure>
+    <figure><img src="gallery/g13.jpg" width="1200" height="611" loading="lazy" alt="Speaking at IIT Delhi, September 2024"><figcaption>Speaking at IIT Delhi, September 2024</figcaption></figure>
+    <figure><img src="gallery/g03.jpg" width="1200" height="823" loading="lazy" alt="At NBRCOM 2024, AIIMS New Delhi"><figcaption>At NBRCOM 2024, AIIMS New Delhi</figcaption></figure>
+    <figure><img src="gallery/g12.jpg" width="1200" height="611" loading="lazy" alt="Brain and Cognitive Sciences Colloquium, IIT Delhi, September 2024"><figcaption>Brain and Cognitive Sciences Colloquium, IIT Delhi, September 2024</figcaption></figure>
+    <figure><img src="gallery/g06.jpg" width="1200" height="823" loading="lazy" alt="With colleagues at the 5th NBRCOM, December 2024"><figcaption>With colleagues at the 5th NBRCOM, December 2024</figcaption></figure>
+    <figure><img src="gallery/g10.jpg" width="1073" height="1200" loading="lazy" alt="At AIIMS New Delhi"><figcaption>At AIIMS New Delhi</figcaption></figure>
+    <figure><img src="gallery/g02.jpg" width="1200" height="607" loading="lazy" alt="With collaborators, December 2024"><figcaption>With collaborators, December 2024</figcaption></figure>
+    <figure><img src="gallery/g07.jpg" width="718" height="1200" loading="lazy" alt="With colleagues at a digital healthcare event, November 2024"><figcaption>With colleagues at a digital healthcare event, November 2024</figcaption></figure>
+    <figure><img src="gallery/g04.jpg" width="1200" height="823" loading="lazy" alt="NBRCOM 2024, AIIMS New Delhi"><figcaption>NBRCOM 2024, AIIMS New Delhi</figcaption></figure>
+    <figure><img src="gallery/g09.jpg" width="1200" height="611" loading="lazy" alt="With a colleague, November 2024"><figcaption>With a colleague, November 2024</figcaption></figure>
+    <figure><img src="gallery/g11.jpg" width="1200" height="825" loading="lazy" alt="Team celebration, October 2024"><figcaption>Team celebration, October 2024</figcaption></figure>
+    <figure><img src="gallery/g08.jpg" width="1200" height="611" loading="lazy" alt="With a colleague, November 2024"><figcaption>With a colleague, November 2024</figcaption></figure>
+    <figure><img src="gallery/g01.jpg" width="1200" height="901" loading="lazy" alt="Out with friends"><figcaption>Out with friends</figcaption></figure>
+  </div>
+</div></section>
+
 <footer class="band" id="contact"><div class="wrap">
   <h2 style="color:var(--ink)">Contact</h2>
   <dl class="contact">
@@ -354,6 +433,10 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
     <dt>Email</dt><dd><a href="mailto:hrohityadav@iitd.ac.in">hrohityadav@iitd.ac.in</a><br><a href="mailto:hrohityadavcct@gmail.com">hrohityadavcct@gmail.com</a></dd>
     <dt>Mobile</dt><dd><a href="tel:+918890362595">+91 88903 62595</a></dd>
   </dl>
+  <div class="links2">
+    <a href="mailto:hrohityadav@iitd.ac.in">Email</a>
+    <a href="https://github.com/Hrohit03">GitHub</a>
+  </div>
   <p style="margin-top:28px">Hrohit Yadav</p>
 </div></footer>
 
@@ -362,30 +445,61 @@ footer{border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const me=a=>esc(a).replace(/Yadav RK\+?/,m=>'<span class="me">'+m+'</span>');
 
-const themes=[
- ["Pre-movement brain dynamics","EEG microstates, time-frequency and source analysis","What the brain does in the moments before a voluntary lift, and whether those signals carry the load a person intends to move. Useful for brain-machine interfaces that act on intention."],
- ["Muscle synergies","EMG and motion capture","How groups of upper- and lower-limb muscles coordinate across the phases of a repeated loading and unloading task, analysed at the group level."],
- ["Assistive exosuits","EMG, OpenSim and metabolic cost","Testing a cable-driven, bilateral upper-limb exosuit for gravity compensation, with muscle activity, joint kinematics and oxygen uptake. Part of a DRDO-funded wearable soft robotics project."],
- ["Deciding to stop","Current direction at IIT Delhi","When a person decides to stop a movement, and when they become aware of that decision, measured with EEG alongside behaviour."]
-];
-document.getElementById('themes').innerHTML=themes.map(t=>`<div class="theme"><div class="tag">${esc(t[1])}</div><h3>${esc(t[0])}</h3><p>${esc(t[2])}</p></div>`).join('');
-
+/* publications: year, title, authors, venue, doi, role, open access */
 const pubs=[
- ["2026","Pre-movement EEG microstates reflect intended lifted load of volitional movement","Yadav RK, Ghosh S, Kumar L, Bhasin S, Roy S, Sharma R, Muthukrishnan SP","Frontiers in Computational Neuroscience, 20:1784913","https://doi.org/10.3389/fncom.2026.1784913"],
- ["2026","Mechanical load modulates premovement cortical activity during voluntary upper limb movement","Bhagat V, Yadav RK, Ghosh S, Muthukrishnan SP, Roy S, Dobbins C, Lanari Bo AP","Scientific Reports","https://doi.org/10.1038/s41598-026-72508-9"],
- ["2026","EEG-based characterization of cortical dynamics during graded resistance exercise","Bhagat V+, Yadav RK+, Ghosh S+, Muthukrishnan SP, Lanari Bo AP, Roy S, Dobbins C","IEEE Journal of Biomedical and Health Informatics","https://doi.org/10.1109/JBHI.2026.3745288"],
- ["2025","Decoding the brain-machine interaction for upper limb assistive technologies: advances and challenges","Ghosh S, Yadav RK, Soni S, Giri S, Muthukrishnan SP, Kumar L, Bhasin S, Roy S","Frontiers in Human Neuroscience, 19:1532783","https://doi.org/10.3389/fnhum.2025.1532783"],
- ["2020","Effect of EEG neurofeedback training in patients with moderate–severe traumatic brain injury","Gupta RK, Afsar M, Yadav RK, Shukla DP, Rajeswaran J","NeuroRegulation, 7(2), 75–83","https://doi.org/10.15540/nr.7.2.75"]
+ ["2026","Pre-movement EEG microstates reflect intended lifted load of volitional movement","Yadav RK, Ghosh S, Kumar L, Bhasin S, Roy S, Sharma R, Muthukrishnan SP","Frontiers in Computational Neuroscience, 20:1784913","https://doi.org/10.3389/fncom.2026.1784913","First author",1],
+ ["2026","Mechanical load modulates premovement cortical activity during voluntary upper limb movement","Bhagat V, Yadav RK, Ghosh S, Muthukrishnan SP, Roy S, Dobbins C, Lanari Bo AP","Scientific Reports","https://doi.org/10.1038/s41598-026-72508-9","Co-author",1],
+ ["2026","EEG-based characterization of cortical dynamics during graded resistance exercise","Bhagat V+, Yadav RK+, Ghosh S+, Muthukrishnan SP, Lanari Bo AP, Roy S, Dobbins C","IEEE Journal of Biomedical and Health Informatics","https://doi.org/10.1109/JBHI.2026.3745288","Co-first author",0],
+ ["2025","Decoding the brain-machine interaction for upper limb assistive technologies: advances and challenges","Ghosh S, Yadav RK, Soni S, Giri S, Muthukrishnan SP, Kumar L, Bhasin S, Roy S","Frontiers in Human Neuroscience, 19:1532783","https://doi.org/10.3389/fnhum.2025.1532783","Co-author",1],
+ ["2020","Effect of EEG neurofeedback training in patients with moderate–severe traumatic brain injury","Gupta RK, Afsar M, Yadav RK, Shukla DP, Rajeswaran J","NeuroRegulation, 7(2), 75–83","https://doi.org/10.15540/nr.7.2.75","Co-author",0]
 ];
-const pre=[["2025","High classification accuracy does not guarantee neurophysiological validity: a critical evaluation of graph attention network interpretability in MEG","Singh A, Ghosh S, Verma K, Yadav RK","Research Square preprint, under review","https://doi.org/10.21203/rs.3.rs-7433252/v1"]];
-const prep=[
- ["","Phase-dependent modulation of muscle synergies during a loading-unloading task","Yadav RK+, Pathera R+, Ghosh S+, Bhagat V, Choudhary K, Kumar L, Bhasin S, Roy S, Muthukrishnan SP","Manuscript in preparation",""],
- ["","Pre-movement EEG dynamics as a reflective indicator of movement planning and preparation in a loading-unloading task","Ghosh S+, Yadav RK+, Choudhary K, Jakhar D, Kumar L, Bhasin S, Tayade P, Kaur S, Sharma R, Roy S, Muthukrishnan SP","Manuscript in preparation",""]
+const more=[
+ ["2025","High classification accuracy does not guarantee neurophysiological validity: a critical evaluation of graph attention network interpretability in MEG","Singh A, Ghosh S, Verma K, Yadav RK","Research Square, under review","https://doi.org/10.21203/rs.3.rs-7433252/v1","Co-author",0,"Preprint"],
+ ["","Phase-dependent modulation of muscle synergies during a loading-unloading task","Yadav RK+, Pathera R+, Ghosh S+, Bhagat V, Choudhary K, Kumar L, Bhasin S, Roy S, Muthukrishnan SP","Manuscript","","Co-first author",0,"In preparation"],
+ ["","Pre-movement EEG dynamics as a reflective indicator of movement planning and preparation in a loading-unloading task","Ghosh S+, Yadav RK+, Choudhary K, Jakhar D, Kumar L, Bhasin S, Tayade P, Kaur S, Sharma R, Roy S, Muthukrishnan SP","Manuscript","","Co-first author",0,"In preparation"]
 ];
-const row=p=>`<li><span class="yr">${esc(p[0])}</span><div><div class="t">${p[4]?`<a href="${esc(p[4])}">${esc(p[1])}</a>`:esc(p[1])}</div><div class="a">${me(p[2])}</div><div class="v">${esc(p[3])}</div></div></li>`;
-document.getElementById('pubs').innerHTML=pubs.map(row).join('');
-document.getElementById('pre').innerHTML=pre.map(row).join('');
-document.getElementById('prep').innerHTML=prep.map(row).join('');
+const card=p=>`<article class="card"><div class="meta"><span class="pill">${esc(p[7]||'Journal article')}</span><span class="pill role">${esc(p[5])}</span>${p[6]?'<span class="pill oa">Open access</span>':''}${p[0]?`<span class="yr">${esc(p[0])}</span>`:''}</div><h3>${p[4]?`<a href="${esc(p[4])}">${esc(p[1])}</a>`:esc(p[1])}</h3><div class="a">${me(p[2])}</div><div class="v">${esc(p[3])}</div>${p[4]?`<a class="go" href="${esc(p[4])}">Read the paper</a>`:''}</article>`;
+document.getElementById('pubs').innerHTML=pubs.map(card).join('');
+document.getElementById('more').innerHTML=more.map(card).join('');
+
+/* projects: icon, title, years, status, places, tags, text */
+const ic={
+ brain:'<svg viewBox="0 0 80 64"><path d="M40 10c-8-8-24-4-24 8-10 2-12 16-4 22-2 10 10 16 18 12 4 6 16 6 20 0 8 4 20-2 18-12 8-6 6-20-4-22 0-12-16-16-24-8z" fill="none" stroke="#fff" stroke-width="3"/><path d="M40 10v44M26 24c6 2 8 8 6 14M54 24c-6 2-8 8-6 14" fill="none" stroke="#fff" stroke-width="2.5" opacity=".7"/></svg>',
+ muscle:'<svg viewBox="0 0 80 64"><path d="M10 50c10-4 14-14 16-24 2-10 10-16 20-14 10 2 12 12 8 20 8-2 16 4 16 12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><g fill="#ff8a92"><circle cx="30" cy="30" r="4"/><circle cx="46" cy="24" r="4"/><circle cx="60" cy="40" r="4"/></g></svg>',
+ exo:'<svg viewBox="0 0 80 64"><path d="M14 52 30 30 58 22" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M14 52 30 30 58 22" fill="none" stroke="#ff8a92" stroke-width="2" stroke-dasharray="4 4"/><circle cx="30" cy="30" r="6" fill="#ff8a92"/></svg>',
+ stop:'<svg viewBox="0 0 80 64"><polygon points="28,8 52,8 68,24 68,40 52,56 28,56 12,40 12,24" fill="none" stroke="#fff" stroke-width="3.5"/><rect x="26" y="29" width="28" height="6" rx="3" fill="#ff8a92"/></svg>',
+ pain:'<svg viewBox="0 0 80 64"><circle cx="28" cy="32" r="12" fill="none" stroke="#fff" stroke-width="3"/><circle cx="54" cy="32" r="12" fill="none" stroke="#ff8a92" stroke-width="3"/><path d="M8 56h64" stroke="#fff" stroke-width="2" opacity=".6"/></svg>',
+ nf:'<svg viewBox="0 0 80 64"><rect x="10" y="12" width="60" height="38" rx="4" fill="none" stroke="#fff" stroke-width="3"/><path d="M16 36l8-8 8 6 10-14 8 10 8-4" fill="none" stroke="#ff8a92" stroke-width="2.5"/></svg>',
+ ms:'<svg viewBox="0 0 80 64"><path d="M14 32c8-14 20-14 26 0s18 14 26 0" fill="none" stroke="#fff" stroke-width="3"/><g fill="#ff8a92"><circle cx="24" cy="24" r="3"/><circle cx="40" cy="32" r="3"/><circle cx="56" cy="40" r="3"/></g></svg>'
+};
+const proj=[
+ ["stop","Deciding to stop a movement","2026 – present","Ongoing","IIT Delhi",["EEG","Motor inhibition","Awareness"],"When a person decides to stop a movement, and when they become aware of that decision, measured with EEG alongside behaviour."],
+ ["brain","Pre-movement brain dynamics","2024 – 2026","Writing up","AIIMS New Delhi · IIT Delhi",["EEG microstates","Time-frequency","Source analysis"],"What the brain does in the moments before a voluntary lift, and whether those signals carry the load a person intends to move."],
+ ["muscle","Muscle synergies in loading and unloading","2024 – 2026","Writing up","AIIMS New Delhi · IIT Delhi",["EMG","Motion capture","Synergies"],"How groups of upper- and lower-limb muscles coordinate across the phases of a repeated loading and unloading task."],
+ ["exo","Wearable soft robotics exosuit","2024 – 2026","Completed","AIIMS New Delhi · IIT Delhi · DRDO-funded",["Exosuit","OpenSim","Metabolic cost"],"Testing a cable-driven, bilateral upper-limb exosuit for gravity compensation, with muscle activity, joint kinematics and oxygen uptake."],
+ ["ms","Cognition in multiple sclerosis","2023 – 2024","Completed","AIIMS New Delhi",["Cognition","Clinical cohort"],"A cross-sectional and longitudinal study of cognitive decline in people with multiple sclerosis."],
+ ["pain","Emotion, social presence and pain","2020 – 2023","Completed","Sapienza University of Rome",["EEG","Pain","Social neuroscience"],"An EEG study of how positive or neutral emotion and a partner's presence shape experimentally induced pain."],
+ ["nf","Neurofeedback after brain injury","2018 – 2020","Completed","NIMHANS, Bengaluru",["EEG neurofeedback","TBI","Rehabilitation"],"Comparing cognitive retraining and EEG neurofeedback training in people with traumatic brain injury."]
+];
+document.getElementById('proj').innerHTML=proj.map(p=>`<article class="card proj"><div class="thumb" aria-hidden="true">${ic[p[0]]}</div><div class="meta"><span class="yr">${esc(p[2])}</span><span class="pill">${esc(p[3])}</span></div><h3>${esc(p[1])}</h3><div class="a">${esc(p[4])}</div><p>${esc(p[6])}</p><div class="meta">${p[5].map(t=>`<span class="pill">${esc(t)}</span>`).join('')}</div></article>`).join('');
+
+/* example signal panels */
+const P=(pts)=>pts.map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join('');
+{let g='';const ch=['C3','Cz','C4'];
+ ch.forEach((c,k)=>{const y0=38+k*44;let pts=[];for(let x=36;x<=312;x+=1.5){const pre=x>150&&x<230?(1-(x-150)/80*.6):(x>=230?.45:1);const v=pre*(7*Math.sin(x*.42+k)+4*Math.sin(x*.95+k*2))+2*Math.sin(x*2.3);pts.push([x,y0+v])}
+ g+=`<text x="4" y="${y0+4}" font-size="12" fill="var(--soft)">${c}</text><path d="${P(pts)}" fill="none" stroke="var(--blue)" stroke-width="1.3"/>`});
+ g+='<line x1="230" y1="14" x2="230" y2="160" stroke="var(--red)" stroke-width="1.5" stroke-dasharray="4 3"/><text x="234" y="166" font-size="12" fill="var(--red)">movement onset</text>';
+ document.getElementById('sEEG').innerHTML=g;}
+{const X=f=>40+f*7,Y=v=>140-v;let rest=[],prep=[];
+ for(let f=1;f<=38;f+=.5){const b=60*Math.exp(-f/9)+4;const a=46*Math.exp(-((f-10)**2)/6);const be=14*Math.exp(-((f-21)**2)/18);rest.push([X(f),Y(b+a+be)]);prep.push([X(f),Y(b+a*.45+be*.5)])}
+ let g=`<rect x="${X(8)}" y="16" width="${X(13)-X(8)}" height="124" fill="var(--blue)" opacity=".1"/><rect x="${X(13)}" y="16" width="${X(30)-X(13)}" height="124" fill="var(--red)" opacity=".07"/>`+
+ `<text x="${X(8.6)}" y="28" font-size="12" fill="var(--blue)">alpha</text><text x="${X(19)}" y="28" font-size="12" fill="var(--red)">beta</text>`+
+ `<line x1="40" y1="140" x2="312" y2="140" stroke="var(--line)"/><path d="${P(rest)}" fill="none" stroke="var(--soft)" stroke-width="1.8"/><path d="${P(prep)}" fill="none" stroke="var(--blue)" stroke-width="2.2"/>`+
+ `<text x="40" y="158" font-size="12" fill="var(--soft)">1</text><text x="${X(10)-6}" y="158" font-size="12" fill="var(--soft)">10</text><text x="${X(20)-6}" y="158" font-size="12" fill="var(--soft)">20</text><text x="${X(30)-6}" y="158" font-size="12" fill="var(--soft)">30 Hz</text>`+
+ `<text x="200" y="64" font-size="12" fill="var(--soft)">rest</text><text x="200" y="80" font-size="12" fill="var(--blue)">before movement</text>`;
+ document.getElementById('sPSD').innerHTML=g;}
+{let e=[],a=[];for(let x=36;x<=312;x+=1.2){const t=(x-36)/276;const env=t>.3&&t<.75?Math.sin(Math.PI*(t-.3)/.45):.06;e.push([x,52+env*26*Math.sin(x*1.9)*Math.cos(x*.7)]);const ang=t<.3?0:t<.75?(1-Math.cos(Math.PI*(t-.3)/.45))/2:1-(t-.75)/.25*.15;a.push([x,150-ang*56])}
+ document.getElementById('sEMG').innerHTML=`<text x="4" y="56" font-size="12" fill="var(--soft)">EMG</text><path d="${P(e)}" fill="none" stroke="var(--red)" stroke-width="1.1"/><text x="4" y="124" font-size="12" fill="var(--soft)">elbow</text><text x="4" y="138" font-size="12" fill="var(--soft)">angle</text><path d="${P(a)}" fill="none" stroke="var(--blue)" stroke-width="2.4"/><line x1="36" y1="150" x2="312" y2="150" stroke="var(--line)"/>`;}
 
 const exp=[
  ["Dec 2026 – present","Postdoctoral Fellow","Indian Institute of Technology Delhi"],
