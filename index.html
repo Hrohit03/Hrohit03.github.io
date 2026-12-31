@@ -89,7 +89,8 @@ figcaption{font-size:14px;color:var(--soft);margin-top:8px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
 .chips li{background:var(--panel);border:1px solid var(--line);padding:6px 12px;border-radius:20px;font-size:15px}
 .grp{margin-bottom:18px}.grp h3{font-size:17px;color:var(--soft);font-weight:400;margin-bottom:8px}
-.award{display:flex;gap:14px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.award{display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--bg);margin-top:8px}
+.award .yr{display:inline-block;margin-right:6px;padding:6px 12px;border-radius:12px;background:light-dark(#fde8ea,#3a1a1e);font-size:16px}
 footer{border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
 .contact{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 20px;margin:0;max-width:560px;padding:20px 22px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:8px;font-size:16px;line-height:1.5}
 .contact dt{color:var(--soft);font-weight:600}
@@ -233,6 +234,11 @@ html.js [id]{scroll-margin-top:80px}
 .step p{margin:10px 0 0;color:#a9bdd2;font-size:16px}
 .dark .stat b{color:#fff}.dark .note{color:#7f95ad}
 @media (prefers-reduced-motion:reduce){.live,.ed .halo{animation:none}}
+.proj .thumb{position:relative}
+.proj .photo{position:relative;margin:-18px -18px 6px;border-bottom:1px solid var(--line);background:#e9eef4;border-radius:10px 10px 0 0;overflow:hidden}
+.proj .photo img{display:block;width:100%;height:auto}
+.badge{position:absolute;top:12px;right:12px;padding:5px 12px;border-radius:16px;font:700 13px/1 system-ui,-apple-system,sans-serif;color:#fff;background:#64748b}
+.badge.b-ongoing{background:#10b981}.badge.b-writing{background:#f59e0b;color:#1f1300}.badge.b-completed{background:#0b4f8a}
 </style>
 </head>
 <body>
@@ -578,7 +584,7 @@ html.js [id]{scroll-margin-top:80px}
     <h2>Education</h2>
     <ul class="tl" id="edu"></ul>
     <h2 style="margin-top:32px">Recognition</h2>
-    <div class="award"><span class="yr">2024</span><span>Best poster presentation award, NBRCOM, AIIMS New Delhi</span></div>
+    <div class="award"><span class="yr">🏆 2024</span> <span>Best poster presentation award, NBRCOM, AIIMS New Delhi</span></div>
   </div>
 </div></section>
 
@@ -685,7 +691,8 @@ const proj=[
  ["pain","Emotion, social presence and pain","2020 – 2023","Completed","Sapienza University of Rome",["EEG","Pain","Social neuroscience"],"An EEG study of how positive or neutral emotion and a partner's presence shape experimentally induced pain."],
  ["nf","Neurofeedback after brain injury","2018 – 2020","Completed","NIMHANS, Bengaluru",["EEG neurofeedback","TBI","Rehabilitation"],"Comparing cognitive retraining and EEG neurofeedback training in people with traumatic brain injury."]
 ];
-document.getElementById('proj').innerHTML=proj.map(p=>`<article class="card proj"><div class="thumb" aria-hidden="true">${ic[p[0]]}</div><div class="meta"><span class="yr">${esc(p[2])}</span><span class="pill">${esc(p[3])}</span></div><h3>${esc(p[1])}</h3><div class="a">${esc(p[4])}</div><p>${esc(p[6])}</p><div class="meta">${p[5].map(t=>`<span class="pill">${esc(t)}</span>`).join('')}</div></article>`).join('');
+const SC={brain:['scene-gel.svg','Illustration of two researchers filling an EEG cap with gel on a seated participant'],muscle:['scene-emg.svg','Illustration of a researcher sticking EMG sensors on a participant\'s arm and shoulder']};
+document.getElementById('proj').innerHTML=proj.map(p=>`<article class="card proj">${SC[p[0]]?`<div class="photo"><img src="${SC[p[0]][0]}" alt="${SC[p[0]][1]}" loading="lazy" width="400" height="240"><span class="badge b-${p[3].split(' ')[0].toLowerCase()}">${esc(p[3])}</span></div>`:`<div class="thumb" aria-hidden="true">${ic[p[0]]}<span class="badge b-${p[3].split(' ')[0].toLowerCase()}">${esc(p[3])}</span></div>`}<div class="meta"><span class="yr">${esc(p[2])}</span></div><h3>${esc(p[1])}</h3><div class="a">${esc(p[4])}</div><p>${esc(p[6])}</p><div class="meta">${p[5].map(t=>`<span class="pill">${esc(t)}</span>`).join('')}</div></article>`).join('');
 
 /* example signal panels */
 const P=(pts)=>pts.map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join('');
